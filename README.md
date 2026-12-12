@@ -44,7 +44,7 @@ sentinel-linux/
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/sentinel-linux.git
+git clone https://github.com/luizacau/Sentinel-Linux.git
 ```
 
 Enter the project directory:
