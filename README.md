@@ -1,22 +1,22 @@
 # Sentinel Linux
 
-**Ferramenta de monitoramento e diagnóstico de sistemas Linux desenvolvida em Python.**
+**Linux system monitoring and diagnostics tool developed in Python.**
 
-O Sentinel Linux é um projeto que permite acompanhar informações do sistema em tempo real por meio de um dashboard web, utilizando coleta de dados com Psutil, uma API desenvolvida com Flask e armazenamento histórico em SQLite.
+Sentinel Linux is a project that allows users to monitor system information in real time through a web dashboard, using data collection with Psutil, an API developed with Flask, and historical data storage with SQLite.
 
-## Funcionalidades
+## Features
 
-- Monitoramento do uso de CPU.
-- Monitoramento de memória RAM.
-- Monitoramento do armazenamento em disco.
-- Monitoramento de tráfego de rede.
-- Medição de velocidade de download e upload.
-- Listagem dos processos em execução.
-- Histórico de monitoramento armazenado em SQLite.
-- Dashboard web com gráficos dinâmicos.
-- API REST para consulta das informações do sistema.
+- CPU usage monitoring.
+- RAM usage monitoring.
+- Disk storage monitoring.
+- Network traffic monitoring.
+- Download and upload speed measurement.
+- Running process listing.
+- Monitoring history stored in SQLite.
+- Web dashboard with dynamic charts.
+- REST API for retrieving system information.
 
-## Tecnologias utilizadas
+## Technologies Used
 
 - Python
 - Flask
@@ -27,7 +27,7 @@ O Sentinel Linux é um projeto que permite acompanhar informações do sistema e
 - JavaScript
 - Chart.js
 
-## Estrutura do projeto
+## Project Structure
 
 ```text
 sentinel-linux/
@@ -43,48 +43,48 @@ sentinel-linux/
 └── teste_*.py
 ```
 
-## Instalação
+## Installation
 
-Clone o repositório:
+Clone the repository:
 
 ```bash
 git clone https://github.com/luizacau/Sentinel-Linux.git
 cd Sentinel-Linux
 ```
 
-Crie um ambiente virtual:
+Create a virtual environment:
 
 ```bash
 python3 -m venv .venv
 ```
 
-Ative o ambiente virtual:
+Activate the virtual environment:
 
 ```bash
 source .venv/bin/activate
 ```
 
-Instale as dependências:
+Install the dependencies:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-## Execução
+## Usage
 
-Inicie o coletor de dados em um terminal:
+Start the data collector in a terminal:
 
 ```bash
 python coletor.py
 ```
 
-Em outro terminal, ative o ambiente virtual e execute:
+In another terminal, activate the virtual environment and run:
 
 ```bash
 python app.py
 ```
 
-Acesse o dashboard pelo navegador:
+Access the dashboard through your browser:
 
 ```text
 http://127.0.0.1:5000
@@ -92,34 +92,34 @@ http://127.0.0.1:5000
 
 ## API
 
-| Endpoint | Descrição |
+| Endpoint | Description |
 |---|---|
-| `/api/status` | Informações atuais do sistema |
-| `/api/historico` | Histórico de monitoramento |
-| `/api/processos` | Processos em execução |
+| `/api/status` | Current system information |
+| `/api/historico` | Monitoring history |
+| `/api/processos` | Running processes |
 
-## Testes
+## Tests
 
-O projeto possui scripts de teste para verificar:
+The project includes test scripts to verify:
 
-- Monitoramento do sistema.
-- Integração entre os módulos.
-- Armazenamento e consulta do histórico.
-- Listagem de processos.
-- Estatísticas e velocidade de rede.
-- Criação do banco de dados.
+- System monitoring.
+- Integration between modules.
+- Historical data storage and retrieval.
+- Process listing.
+- Network statistics and speed.
+- Database creation.
 
-Execute os testes individualmente com Python. Exemplo:
+Run the tests individually using Python. Example:
 
 ```bash
 python teste_monitor.py
 ```
 
-## Objetivo
+## Objective
 
-O Sentinel Linux foi desenvolvido como projeto de estudo na área de Sistemas de Informação, com o objetivo de aplicar conhecimentos de Python, monitoramento de sistemas, desenvolvimento web, APIs e bancos de dados.
+Sentinel Linux was developed as a learning project in the field of Information Systems, with the goal of applying knowledge of Python, system monitoring, web development, APIs, and databases.
 
-## Autor
+## Author
 
 **Luiza Cau**
 
