@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sentinel Linux</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Sentinel Linux</h1>
+        <p>Monitoramento do sistema em tempo real</p>
+    </header>
+
+    <main>
+
+        <section class="dashboard">
+
+            <div class="card">
+                <h2>CPU</h2>
+                <p id="cpu">Carregando...</p>
+
+                <div class="progress-bar">
+                    <div class="progress-fill" id="cpu-bar"></div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Memória RAM</h2>
+                <p id="ram">Carregando...</p>
+
+                <div class="progress-bar">
+                    <div class="progress-fill" id="ram-bar"></div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Disco</h2>
+                <p id="disco">Carregando...</p>
+
+                <div class="progress-bar">
+                    <div class="progress-fill" id="disco-bar"></div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Rede</h2>
+                <p id="rede">Carregando...</p>
+            </div>
+
+        </section>
+
+        <section class="graficos">
+
+            <div class="card">
+                <h2>Histórico da CPU</h2>
+                <canvas id="graficoCPU"></canvas>
+            </div>
+
+            <div class="card">
+                <h2>Histórico da Memória RAM</h2>
+                <canvas id="graficoRAM"></canvas>
+            </div>
+
+        </section>
+
+        <!-- Processos em execução -->
+        <section class="processos">
+
+            <div class="card">
+                <h2>Processos em execução</h2>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Processo</th>
+                            <th>PID</th>
+                            <th>CPU (%)</th>
+                            <th>RAM (%)</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="lista-processos">
+                        <tr>
+                            <td colspan="4">Carregando processos...</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

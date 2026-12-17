@@ -1,0 +1,169 @@
+
+/* CONFIGURAÇÕES GERAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0f172a;
+    color: #f8fafc;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+/* CABEÇALHO */
+header {
+    background-color: #1e293b;
+    padding: 30px;
+    text-align: center;
+    border-bottom: 2px solid #334155;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+    color: #38bdf8;
+}
+
+header p {
+    color: #94a3b8;
+}
+
+/* DASHBOARD */
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 30px;
+}
+
+/* CARTÕES */
+.card {
+    background-color: #1e293b;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #334155;
+    transition: 0.3s;
+    min-width: 0;
+}
+
+.card:hover {
+    border-color: #38bdf8;
+    transform: translateY(-3px);
+}
+
+.card h2 {
+    color: #94a3b8;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    font-size: 28px;
+    font-weight: bold;
+    color: #38bdf8;
+}
+
+/* BARRAS DE PROGRESSO */
+.progress-bar {
+    width: 100%;
+    height: 9px;
+    background-color: #334155;
+    border-radius: 10px;
+    margin-top: 15px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    width: 0%;
+    height: 100%;
+    background-color: #38bdf8;
+    border-radius: 10px;
+    transition: width 0.5s ease;
+}
+
+/* GRÁFICOS */
+.graficos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 0 30px 30px;
+}
+
+.graficos canvas {
+    width: 100% !important;
+    max-height: 280px;
+}
+
+/* PROCESSOS */
+.processos {
+    padding: 0 30px 30px;
+}
+
+.processos .card {
+    overflow-x: auto;
+}
+
+.processos table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    text-align: left;
+}
+
+.processos th,
+.processos td {
+    padding: 14px 16px;
+    border-bottom: 1px solid #334155;
+}
+
+.processos th {
+    color: #38bdf8;
+    font-size: 14px;
+    background-color: #172338;
+}
+
+.processos td {
+    color: #e2e8f0;
+    font-size: 14px;
+}
+
+.processos tbody tr:nth-child(even) {
+    background-color: #243247;
+}
+
+.processos tbody tr:hover {
+    background-color: #334155;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 800px) {
+    .graficos {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .dashboard {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    .graficos {
+        padding: 0 20px 20px;
+    }
+
+    .processos {
+        padding: 0 20px 20px;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+}
