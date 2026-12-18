@@ -1,34 +1,33 @@
-import time # importa a biblioteca responsavel por medir o tempo
-import psutil # importa a biblioteca responsavel por monitorar o sistema operacional
+import time 
+import psutil 
 
 
-# Função que verifica o uso da CPU e retorna a porcentagem de utilização
 def get_cpu_usage():
     """Retorna a utilização atual da CPU em porcentagem."""
     return psutil.cpu_percent(interval=1)
 
-# Função que coleta informações da memória RAM 
+
 def get_memory_usage():
     """Retorna informações sobre a memória RAM."""
     memory = psutil.virtual_memory()
-# retorna um dicionario com os dados relevantes
+
     return {        
-        "total": round(memory.total / (1024 ** 3), 2), #memory.total é memoria RAm total
-        "used": round(memory.used / (1024 ** 3), 2), #memory.used é memoria utilizada
-        "available": round(memory.available / (1024 ** 3), 2), #memory.available é memoria disponivel
-        "percent": memory.percent #memory.percent é porcentagem de utilização da memoria ram
+        "total": round(memory.total / (1024 ** 3), 2),
+        "used": round(memory.used / (1024 ** 3), 2), 
+        "available": round(memory.available / (1024 ** 3), 2),
+        "percent": memory.percent 
     }
 
-#Função que coleta informações sobre o armazenamento
+
 def get_disk_usage():
     """Retorna informações sobre o espaço em disco."""
     
-    disk = psutil.disk_usage('/') #consulta o armazenamento da partição raiz.
+    disk = psutil.disk_usage('/') 
     return {
-        "total": round(disk.total / (1024 ** 3), 2), #capacidade total.
-        "used": round(disk.used / (1024 ** 3), 2), #espaço ocupado.
-        "free": round(disk.free / (1024 ** 3), 2), #espaço livre.
-        "percent": disk.percent #porcentagem utilizada.
+        "total": round(disk.total / (1024 ** 3), 2), 
+        "used": round(disk.used / (1024 ** 3), 2), 
+        "free": round(disk.free / (1024 ** 3), 2),
+        "percent": disk.percent
     }
 
 def get_network_usage():
@@ -37,8 +36,8 @@ def get_network_usage():
     network = psutil.net_io_counters()
 
     return {
-        "bytes_sent": round(network.bytes_sent / (1024 ** 2), 2), #quantidade total de dados enviados.
-        "bytes_recv": round(network.bytes_recv / (1024 ** 2), 2) #quantidade total de dados recebidos.    
+        "bytes_sent": round(network.bytes_sent / (1024 ** 2), 2),
+        "bytes_recv": round(network.bytes_recv / (1024 ** 2), 2)    
     }
 
 def get_network_speed(interval=1):
