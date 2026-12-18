@@ -1,5 +1,5 @@
 
-/* CONFIGURAÇÕES GERAIS */
+
 * {
     margin: 0;
     padding: 0;
@@ -13,7 +13,7 @@ body {
     min-height: 100vh;
 }
 
-/* CABEÇALHO */
+
 header {
     background-color: #1e293b;
     padding: 30px;
@@ -31,7 +31,7 @@ header p {
     color: #94a3b8;
 }
 
-/* DASHBOARD */
+
 .dashboard {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -39,7 +39,7 @@ header p {
     padding: 30px;
 }
 
-/* CARTÕES */
+
 .card {
     background-color: #1e293b;
     padding: 25px;
@@ -66,7 +66,7 @@ header p {
     color: #38bdf8;
 }
 
-/* BARRAS DE PROGRESSO */
+
 .progress-bar {
     width: 100%;
     height: 9px;
@@ -84,7 +84,7 @@ header p {
     transition: width 0.5s ease;
 }
 
-/* GRÁFICOS */
+
 .graficos {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -97,7 +97,7 @@ header p {
     max-height: 280px;
 }
 
-/* PROCESSOS */
+
 .processos {
     padding: 0 30px 30px;
 }
@@ -138,7 +138,7 @@ header p {
     background-color: #334155;
 }
 
-/* RESPONSIVIDADE */
+
 @media (max-width: 800px) {
     .graficos {
         grid-template-columns: 1fr;
