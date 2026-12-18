@@ -3,7 +3,7 @@ let graficoCPU = null;
 let graficoRAM = null;
 
 
-// ATUALIZA OS INDICADORES DO DASHBOARD
+
 async function atualizarDashboard() {
     try {
         const resposta = await fetch("/api/status");
@@ -36,7 +36,7 @@ async function atualizarDashboard() {
 }
 
 
-// ATUALIZA OS GRÁFICOS HISTÓRICOS
+
 async function atualizarGraficos() {
     try {
         const resposta = await fetch("/api/historico");
@@ -128,7 +128,7 @@ async function atualizarGraficos() {
 }
 
 
-// ATUALIZA A TABELA DE PROCESSOS
+
 async function atualizarProcessos() {
     try {
         const resposta = await fetch("/api/processos");
@@ -167,13 +167,13 @@ async function atualizarProcessos() {
 }
 
 
-// INICIALIZAÇÃO
+
 atualizarDashboard();
 atualizarGraficos();
 atualizarProcessos();
 
 
-// ATUALIZAÇÃO AUTOMÁTICA
+
 setInterval(atualizarDashboard, 5000);
 setInterval(atualizarGraficos, 10000);
 setInterval(atualizarProcessos, 10000);
