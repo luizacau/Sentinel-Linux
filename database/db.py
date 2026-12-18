@@ -26,17 +26,17 @@ def criar_tabelas():
         )
     """)
 
-#Verifica quais colunas já existem
+
     cursor.execute("PRAGMA table_info(monitoramento)")
     colunas = [coluna[1] for coluna in cursor.fetchall()]
 
-# Adiciona download caso ainda não exista
+
     if "download" not in colunas:
         cursor.execute(
             "ALTER TABLE MONITORAMENTO ADD COLUMN download REAL DEFAULT 0"
         )
 
-#Adiciona upload caso ainda não exista
+
     if "upload" not in colunas:
         cursor.execute(
             "ALTER TABLE monitoramento ADD COLUMN upload REAL DEFAULT 0"
